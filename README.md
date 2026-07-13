@@ -1,1 +1,8 @@
 # Operations-Project-for-a-Company
+The ISE 140 Production Operations Optimization project focused on improving the efficiency of a manufacturing operation by optimizing production planning, inventory management, and scheduling. The primary objective was to reduce production costs while ensuring customer demand was consistently met without overproducing or creating inventory shortages.
+
+We began by analyzing historical production and demand data to understand demand variability and identify inefficiencies in the existing production process. I developed forecasting models using quantitative forecasting techniques and evaluated multiple methods to determine which provided the highest accuracy. Our final forecasting model achieved more than 90% forecasting accuracy with a Mean Absolute Deviation (MAD) below 8, allowing us to better predict future demand.
+
+Once demand forecasting was complete, we used Material Requirements Planning (MRP) to determine inventory requirements, production schedules, and procurement timing. We then built a simulation model in ProModel to evaluate different production schedules, machine utilization rates, and workflow configurations. By simulating multiple scenarios before implementation, we were able to identify bottlenecks and determine the most efficient production plan.
+
+The recommendations resulted in a projected 20% reduction in production cycle time and approximately 15% reduction in operational costs, while improving resource utilization and production planning. The project demonstrated how combining forecasting, simulation, and operations research techniques can significantly improve manufacturing efficiency and support better business decisions.
